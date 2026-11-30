@@ -26,13 +26,17 @@ const products = [
     }
 ];
 
-const productSelect = document.getElementById('productName');
+const productSelect = document.getElementById("productName");
 
-products.forEach(product => {
-    const option = document.createElement('option');
+if (productSelect) {
 
-    option.value = product.id;
-    option.textContent = product.name;
+    products.forEach(product => {
 
-    productSelect.appendChild(option);
-});
+        const option = document.createElement("option");
+
+        option.value = product.id;
+        option.textContent = product.name;
+
+        productSelect.appendChild(option);
+    });
+}

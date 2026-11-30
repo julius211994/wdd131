@@ -4,120 +4,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product Review Form">
     <title>Product Review</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-        <h1>Product Review</h1>
+    <main id="main-content" class="container">
+
+        <header>
+            <h1>Product Review</h1>
+        </header>
 
         <form method="get" action="review.html">
 
-            <!-- Product Name -->
-            <label for="productName">Product Name</label>
+            <label for="productName">
+                Product Name <span class="required">*</span>
+            </label>
+
             <select id="productName" name="productName" required>
                 <option value="" selected disabled>Select a Product ...</option>
             </select>
 
-            <label>Overall Rating</label>
+            <fieldset class="rating-fieldset">
 
-            <div class="rating-container">
+                <legend>
+                    Overall Rating <span class="required">*</span>
+                </legend>
 
-                <label class="rating-item">
-                    <span>★</span>
-                    <input type="radio" name="rating" value="1" required>
-                </label>
+                <div class="rating-container">
 
-                <label class="rating-item">
-                    <span>★★</span>
-                    <input type="radio" name="rating" value="2">
-                </label>
+                    <div class="rating-item">
+                        <label for="r1">★</label>
+                        <input id="r1" type="radio" name="rating" value="1" required>
+                    </div>
 
-                <label class="rating-item">
-                    <span>★★★</span>
-                    <input type="radio" name="rating" value="3">
-                </label>
+                    <div class="rating-item">
+                        <label for="r2">★★</label>
+                        <input id="r2" type="radio" name="rating" value="2">
+                    </div>
 
-                <label class="rating-item">
-                    <span>★★★★</span>
-                    <input type="radio" name="rating" value="4">
-                </label>
+                    <div class="rating-item">
+                        <label for="r3">★★★</label>
+                        <input id="r3" type="radio" name="rating" value="3">
+                    </div>
 
-                <label class="rating-item">
-                    <span>★★★★★</span>
-                    <input type="radio" name="rating" value="5">
-                </label>
+                    <div class="rating-item">
+                        <label for="r4">★★★★</label>
+                        <input id="r4" type="radio" name="rating" value="4">
+                    </div>
 
-            </div>
+                    <div class="rating-item">
+                        <label for="r5">★★★★★</label>
+                        <input id="r5" type="radio" name="rating" value="5">
+                    </div>
 
-            <!-- Date of Installation -->
-            <label for="installDate">Date of Installation</label>
+                </div>
+
+            </fieldset>
+
+            <label for="installDate">
+                Date of Installation <span class="required">*</span>
+            </label>
+
             <input type="date" id="installDate" name="installDate" required>
 
-            <!-- Useful Features -->
-            <label>
+            <p class="feature-heading">
                 Which features did you find useful in the product?<br>
                 <em>(Check all that apply)</em>
-            </label>
+            </p>
 
             <div class="checkbox-container">
 
-                <label>
+                <label for="durability">
                     <input type="checkbox" id="durability" name="features" value="Durability">
                     Durability
                 </label>
 
-                <label>
+                <label for="easeOfUse">
                     <input type="checkbox" id="easeOfUse" name="features" value="Ease of Use">
                     Ease of Use
                 </label>
 
-                <label>
+                <label for="performance">
                     <input type="checkbox" id="performance" name="features" value="Performance">
                     Performance
                 </label>
 
-                <label>
+                <label for="design">
                     <input type="checkbox" id="design" name="features" value="Design">
                     Design
                 </label>
 
             </div>
 
-            <!-- Written Review -->
             <label for="review">
                 Written Review
                 <span class="optional">(Optional)</span>
             </label>
 
-            <textarea id="review" name="review" rows="5">
-            </textarea>
+            <textarea id="review" name="review" rows="5"></textarea>
 
-            <!-- User Name -->
             <label for="username">
                 Your Name
                 <span class="optional">(Optional)</span>
             </label>
 
-            <input type="text" id="username" name="username">
+            <input type="text" id="username" name="username" autocomplete="name">
 
-            <!-- Submit -->
             <input type="submit" value="Post Review">
 
         </form>
 
-        <!-- Footer -->
-        <div class="footer">
+        <footer class="footer">
             ©2026 🌺 Julius Conteh 🌺<br>
             Sierra Leone<br>
             Last Modification:
             <span id="lastModified"></span>
-        </div>
+        </footer>
 
-    </div>
+    </main>
 
     <script src="review.js"></script>
 
