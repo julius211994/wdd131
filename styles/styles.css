@@ -175,3 +175,19 @@ textarea:focus {
     outline: 3px solid #005fcc;
     outline-offset: 2px;
 }
+
+@media screen and (min-width: 768px) {
+
+    .container {
+        width: 500px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+}

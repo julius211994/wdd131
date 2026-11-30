@@ -4,9 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Product Review Form">
+    <meta name="description"
+        content="Submit a product review by rating a product, selecting useful features, and sharing feedback about your experience.">
+    <meta name="author" content="Julius Conteh">
     <title>Product Review</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body>
@@ -44,22 +46,22 @@
 
                     <div class="rating-item">
                         <label for="r2">★★</label>
-                        <input id="r2" type="radio" name="rating" value="2">
+                        <input id="r2" type="radio" name="rating" value="2" required>
                     </div>
 
                     <div class="rating-item">
                         <label for="r3">★★★</label>
-                        <input id="r3" type="radio" name="rating" value="3">
+                        <input id="r3" type="radio" name="rating" value="3" required>
                     </div>
 
                     <div class="rating-item">
                         <label for="r4">★★★★</label>
-                        <input id="r4" type="radio" name="rating" value="4">
+                        <input id="r4" type="radio" name="rating" value="4" required>
                     </div>
 
                     <div class="rating-item">
                         <label for="r5">★★★★★</label>
-                        <input id="r5" type="radio" name="rating" value="5">
+                        <input id="r5" type="radio" name="rating" value="5" required>
                     </div>
 
                 </div>
@@ -128,12 +130,7 @@
 
     </main>
 
-    <script src="review.js"></script>
-
-    <script>
-        document.getElementById("lastModified").textContent =
-            document.lastModified;
-    </script>
+    <script src="scripts/review.js" defer></script>
 
 </body>
 

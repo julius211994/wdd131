@@ -29,9 +29,7 @@ const products = [
 const productSelect = document.getElementById("productName");
 
 if (productSelect) {
-
     products.forEach(product => {
-
         const option = document.createElement("option");
 
         option.value = product.id;
@@ -39,4 +37,10 @@ if (productSelect) {
 
         productSelect.appendChild(option);
     });
+}
+
+const lastModified = document.getElementById("lastModified");
+
+if (lastModified) {
+    lastModified.textContent = document.lastModified;
 }
